@@ -4,10 +4,10 @@
 
 [QA tracking docs and templates](https://drive.google.com/drive/u/0/folders/1Phqq3ql56U7VeGDO5OlYZxy6zLpxFZoR)
 
-[Digital Collections Metadata Ingest Specification](https://drive.google.com/drive/u/0/folders/1FD1bCv_cTGl-LQRIY6DJmxfJlTSWvZDi)
+[Digital Collections Metadata Ingest Specification](https://docs.google.com/document/d/1bExRPrnt-9mZvqqssadOxhj7pSnS-9aAUCXbXixipfY/edit)
 
-[Digital Collections Tracking Document](https://drive.google.com/drive/u/0/folders/1FD1bCv_cTGl-LQRIY6DJmxfJlTSWvZDi)
+[Digital Collections Tracking Document](https://docs.google.com/spreadsheets/d/1nqcU2CO-3YzzLZzZzmDuNDbXwVT3zlZ53m83G_PZ490/edit#gid=1725523783)
 
-[UCSC DAMS Data Dictionary](https://drive.google.com/drive/u/0/folders/1FD1bCv_cTGl-LQRIY6DJmxfJlTSWvZDi)
+[UCSC DAMS Data Dictionary](https://docs.google.com/spreadsheets/d/1nqcU2CO-3YzzLZzZzmDuNDbXwVT3zlZ53m83G_PZ490/edit#gid=1725523783)
 
-[UCSC Library DAMS Style Guide](https://drive.google.com/drive/u/0/folders/1FD1bCv_cTGl-LQRIY6DJmxfJlTSWvZDi)
+[UCSC Library DAMS Style Guide]https://docs.google.com/document/d/1xr7q2UCR7UOnmEM498rUhbA72WjMck9UHkdbjC5WytU/edit)
