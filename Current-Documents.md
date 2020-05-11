@@ -10,4 +10,4 @@
 
 [UCSC DAMS Data Dictionary](https://docs.google.com/spreadsheets/d/1nqcU2CO-3YzzLZzZzmDuNDbXwVT3zlZ53m83G_PZ490/edit#gid=1725523783)
 
-[UCSC Library DAMS Style Guide]https://docs.google.com/document/d/1xr7q2UCR7UOnmEM498rUhbA72WjMck9UHkdbjC5WytU/edit)
+[UCSC Library DAMS Style Guide](https://docs.google.com/document/d/1xr7q2UCR7UOnmEM498rUhbA72WjMck9UHkdbjC5WytU/edit)
