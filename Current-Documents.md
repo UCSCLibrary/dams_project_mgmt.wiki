@@ -4,7 +4,7 @@
 
 [QA tracking docs and templates](https://drive.google.com/drive/u/0/folders/1Phqq3ql56U7VeGDO5OlYZxy6zLpxFZoR)
 
-[Digital Collections Metadata Ingest Specification](https://docs.google.com/document/d/1bExRPrnt-9mZvqqssadOxhj7pSnS-9aAUCXbXixipfY/edit)
+[Digital Collections Metadata Ingest Specification](https://drive.google.com/drive/folders/1fBj7wvEyS5wvXkGBNCKwd4tC3_JVEHYr)
 
 [Digital Collections Tracking Document](https://docs.google.com/spreadsheets/d/1nqcU2CO-3YzzLZzZzmDuNDbXwVT3zlZ53m83G_PZ490/edit#gid=1725523783)
 
