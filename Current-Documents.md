@@ -11,3 +11,5 @@
 [UCSC Library DAMS Style Guide](https://docs.google.com/document/d/1xr7q2UCR7UOnmEM498rUhbA72WjMck9UHkdbjC5WytU/edit)
 
 [Development - Notch8 Support](https://drive.google.com/drive/u/0/folders/1gPBpPuWBSJ2cVaYS_EZaj4A0fnaf5rMJ) 
+
+[CONTENTdm Exit Tasks](https://docs.google.com/spreadsheets/d/1WOqjRYTMzL1Y64wLZ-MSy8ZZVvS5v-TTRYmp_hm4rWk/edit#gid=0)
